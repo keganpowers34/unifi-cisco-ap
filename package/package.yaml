@@ -1,0 +1,20 @@
+descriptor-schema-version: "2.10"
+info:
+  name: unifiap
+  description: "UniFi U6-Pro adapter for the Cisco C9130 (native ARM64)"
+  version: "1.5"
+  author-name: keganpowers34
+  author-link: https://github.com/keganpowers34/unifi-cisco-ap
+app:
+  cpuarch: aarch64
+  type: docker
+  resources:
+    profile: custom
+    cpu: 400
+    memory: 32
+    disk: 5
+    network:
+      - interface-name: eth0
+  startup:
+    rootfs: rootfs.img
+    target: /unifiap

@@ -1,0 +1,11 @@
+# your own settings, keys and adoption state
+unifiap.json
+*.key
+*.key.pub
+state.json*
+status.json
+shadow.json
+last_cfg*.txt
+/unifi-cisco-ap
+/unifiap
+/package/out/

@@ -1,0 +1,6 @@
+{
+ "resources": {
+  "profile": "custom", "cpu": 400, "memory": 32, "disk": 5,
+  "network": [{"interface-name": "eth0", "network-name": "iox-nat0"}]
+ }
+}

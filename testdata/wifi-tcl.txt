@@ -1,0 +1,17 @@
+PLAN|2|HouseWiFi|24ghz,5ghz|0|1|WPA-PSK|1|FakePass-1!x
+LINE|wlan unifi2 18 HouseWiFi
+LINE|shutdown
+LINE|radio policy dot11 24ghz
+LINE|radio policy dot11 5ghz
+LINE|no security ft adaptive
+LINE|no security wpa akm dot1x
+LINE|security wpa wpa2
+LINE|security wpa akm psk
+LINE|no security wpa akm sae
+LINE|no security wpa wpa3
+LINE|security pmf optional
+LINE|security wpa psk set-key ascii 0 FakePass-1!x
+LINE|broadcast-ssid
+LINE|no shutdown
+LINE|exit
+RADIO|auto|80|auto|auto
